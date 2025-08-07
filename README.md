@@ -25,8 +25,8 @@ Install using pip: pip install pandas numpy matplotlib seaborn scikit-learn nltk
 
 ```
 1. Clone repository: 
-git clone https://github.com/nataskie/.git
-cd 
+git clone https://github.com/Nataskie/dsnd-recommendation-systems-project.git
+cd dsnd-recommendation-systems-project
 
 2. Launch Jupyter Notebook:
 jupyter notebook Recommendations_with_IBM.ipynb
@@ -48,11 +48,11 @@ assert user_user_recs(user_id, m) == [...]  # Checks recommendations
 ## Project Instructions
 
 Implement and compare different recommendation approaches, including:
- Exploratory Data Analysis
- Rank Based Recommendations
- User-User Based Collaborative Filtering
- Content Based Recommendations
- Matrix Factorization
+ * Exploratory Data Analysis
+ * Rank Based Recommendations
+ * User-User Based Collaborative Filtering
+ * Content Based Recommendations
+ * Matrix Factorization
 
 ## Built With
 
